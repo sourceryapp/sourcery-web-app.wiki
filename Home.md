@@ -2,18 +2,25 @@
 This repository follows the "[git flow](https://nvie.com/posts/a-successful-git-branching-model/)" branching model. In short, `develop` contains the staging branch while `master` contains the production branch. Commits to `develop` and `master` will trigger automated deployments to their respective environments. Features, releases, and hot-fixes are [branched and merged accordingly](https://nvie.com/files/Git-branching-model.pdf).
 
 ## Local Development
+Before continuing, make sure that you have [yarn installed](https://yarnpkg.com/lang/en/docs/install/) on your system. If you're on MacOS with [homebrew](https://brew.sh/), it's as simple as running `brew install yarn` from your terminal.
 
+### Run Development Server (Local)
 ``` bash
 # install dependencies
-$ npm install # Or yarn install
+$ yarn
 
 # serve with hot reload at localhost:3000
 $ npm run dev
+```
 
-# build for production and launch server
+### Run a Production Instance
+```bash
 $ npm run build
 $ npm start
+```
 
+### Generate Static Project (no SSR)
+```bash
 # generate static project
 $ npm run generate
 ```
