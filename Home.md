@@ -10,19 +10,19 @@ Before continuing, make sure that you have [yarn installed](https://yarnpkg.com/
 $ yarn
 
 # serve with hot reload at localhost:3000
-$ npm run dev
+$ yarn run dev
 ```
 
 ### Run a Production Instance
 ```bash
-$ npm run build
-$ npm start
+$ yarn run build
+$ yarn start
 ```
 
 ### Generate Static Project (no SSR)
 ```bash
 # generate static project
-$ npm run generate
+$ yarn run generate
 ```
 
 ## Important Packages & Tools Used
