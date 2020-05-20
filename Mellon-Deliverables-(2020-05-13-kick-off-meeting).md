@@ -1,3 +1,5 @@
+Completed deliverables marked with <s>strikethrough</s>
+
 ## Task 1: Expanding Coverage
 
 - Add cities to places database, including archives contact information -- Wenchao (May-June)
