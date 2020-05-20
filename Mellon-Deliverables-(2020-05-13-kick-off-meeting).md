@@ -1,4 +1,4 @@
-Completed deliverables marked with <s>strikethrough</s>
+Note: completed deliverables marked with <s>strikethrough</s>
 
 ## Task 1: Expanding Coverage
 
