@@ -9,7 +9,7 @@
 1. Sara
 1. Greg
 1. Tom
-1. Wes
+1. Wes @whamrick
 1. Wenchao
 1. Allie
 1. Samson
