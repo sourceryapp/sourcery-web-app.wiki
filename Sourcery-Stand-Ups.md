@@ -3,18 +3,18 @@
 ## For May 29, 2020:
 
 ### A. Random Round Robin:
-1. Garrett
-1. Brian
-1. Brooke
-1. Sara
-1. Greg
-1. Tom
-1. Wes @whamrick
-1. Wenchao
-1. Allie
-1. Samson
+1. Garrett:
+1. Brian: No clean spoons. Want to go over GitHub features; link in wiki to "Using GitHub". Samson has been doing research for location data. Redesign of request process discussion. Considering going forward with Algolia. PDF upload process complete, testing.
+1. Brooke: Move to Github from Google Docs. Small meetings set up over the next week: operating costs, institutional model planning, UI redesign of document request/designing the institutional model. CCEI budget.
+1. Sara: 
+1. Greg & Tom: Business plan of Sourcery, operating costs (Tom): "how much does it actually cost to run this project?". Will be necessary for CCEI and future Mellon endeavors. Start-up year total cost = $252k ($172k soft money, $80k hard money). Running costs in years 2 and beyond = $95k soft + $35k hard ($130k). $130k = 19k transactions. What about selling to institutions for subscriptions (custom instance of Sourcery).
+1. Wes @whamrick: Overlap with Brooke and Tom. We are paying Samson out of CCEI.
+1. Wenchao: Email contact list finished. Also interested in the UI/UX meetings, will do mock-ups for institutional model.
+1. Allie: Business meeting yesterday.
+1. Samson: Going to do trial of Algolia.
 
 ### B. Institutional Model Planning  
+
   
   
   
