@@ -4,17 +4,15 @@
 
 ### A. Random Round Robin:
 1. Tom: Distinct teams on the project to simplify project management (who is on which meetings, etc.). Five functional roles/sub-teams: https://docs.google.com/document/d/11nBp5wKuOZW-9uqOPXuEnDvqzVH9vp9j1ANZUdCIdbQ/edit
-1. Brian:
-1. Brooke:
-1. Garrett:
-1. Allie:
-1. Wes @whamrick:
-1. Greg:
-1. Wenchao:
+1. Brian: PDF issue, functioning now in staging instance of Sourcery, counts pages, does not yet properly calculate costs. Meeting earlier this week to discuss UI changes. Issues in GitHub. UI mods for institutional users. Updating New Request process. Board in Projects.
+1. Brooke: Overlap with Tom/Brian. UI work this week and prep for CCEI.
+1. Garrett: Working on Northeastern meeting. Then working on fall meeting. UI meeting earlier this week.
+1. Allie: CCEI starts next week. UI meeting earlier this week.
+1. Wes @whamrick: Overlap with Tom/Brian/Brooke/Allie.
+1. Greg: Mapping the institutional model meeting on Tuesday.
+1. Wenchao: UI meeting, working on UI mockup of institutional version of Sourcery.
+1. Samson: Algolia, making it easier to search the repository. Was able to replicate demo in the app. Demo: https://www.algolia.com/realtime-search-demo/find-a-repository 
 
-1. Samson:
-
-### B. Institutional Model Planning  
 
   
   
