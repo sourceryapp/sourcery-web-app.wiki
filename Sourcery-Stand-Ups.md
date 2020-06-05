@@ -3,7 +3,7 @@
 ## June 5, 2020:
 
 ### A. Random Round Robin:
-1. Tom:
+1. Tom: Distinct teams on the project to simplify project management (who is on which meetings, etc.). Five functional roles/sub-teams: https://docs.google.com/document/d/11nBp5wKuOZW-9uqOPXuEnDvqzVH9vp9j1ANZUdCIdbQ/edit
 1. Brian:
 1. Brooke:
 1. Garrett:
