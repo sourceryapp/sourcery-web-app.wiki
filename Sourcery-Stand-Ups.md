@@ -1,4 +1,4 @@
-# Sourcery Stand-Up Agenda (Trial Run!)
+# Sourcery Stand-Up Agenda
 
 ## June 5, 2020:
 
