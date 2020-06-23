@@ -1,24 +1,24 @@
-### DESIGN  
+### Design  
 Meets weekly on Tuesdays at 11:30am with Dev Team
 * Brooke Gemmell (Lead)
 * Brian Daley
 * Wenchao Lou
 * Alex Mueller
 
-### DEVELOPMENT  
+### Development  
 Meets weekly on Tuesdays at 11:30am  with Design Team
 * Brian Daley (Lead)
 * Alex Mueller
 * Samson Weiner
 
-### OUTREACH  
+### Outreach  
 Meets on an ad-hoc basis
 * Wes Hamrick (Lead)
 * Emmet de Barra
 * Garrett McComas  
 
 
-### STRATEGY  
+### Strategy  
 Meets weekly on Fridays at 9:30am
 * Tom Scheinfeldt (Lead)
 * Brian Daley
@@ -27,10 +27,10 @@ Meets weekly on Fridays at 9:30am
 * Allie Marsh (strategy team assistant)  
 
 
-### ADVISORY
+### Advisory
 * Tom Scheinfeldt
 * Greg Colati
 * Sara Sikes
 
-### FULL TEAM
+### Full Team
 Meets once per month
