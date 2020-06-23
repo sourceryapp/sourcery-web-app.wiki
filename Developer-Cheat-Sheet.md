@@ -1,5 +1,3 @@
-# Developer Cheat Sheet
-
 Since I can never remember the commands or API calls for this piece of software, I've added this cheat sheet to the source code. I hope it's helpful. - @bdaley
 
 ## API
@@ -37,21 +35,29 @@ this.$store.dispatch('auth/nameofMethod', optionalParam)
 ```
 
 ### Toasts
+
 [Full Documentation](https://github.com/shakee93/vue-toasted)
 
 #### Show
+
 ```js
 this.$toasted.show('Yay!', {options})
 ```
+
 #### Success
+
 ```js
 this.$toasted.success('Yay!', {options})
 ```
+
 #### Info
+
 ```js
 this.$toasted.info('Yay!', {options})
 ```
+
 #### Error
+
 ```js
 this.$toasted.error('Yay!', {options})
 ```
