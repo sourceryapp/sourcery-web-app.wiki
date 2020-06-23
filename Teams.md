@@ -1,4 +1,3 @@
-## TEAMS
 ### DESIGN  
 Meets weekly on Tuesdays at 11:30am with Dev Team
 * Brooke Gemmell (Lead)
