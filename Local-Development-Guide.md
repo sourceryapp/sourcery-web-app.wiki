@@ -57,3 +57,7 @@ The Firebase emulators allow you to simulate the production environment on your 
 # Run the Firebase emulators
 yarn run local
 ```
+
+## Video Demonstration
+
+[https://www.loom.com/share/1708b764516349b0a6c6e411fdaee5d0](https://www.loom.com/share/1708b764516349b0a6c6e411fdaee5d0)
