@@ -12,17 +12,7 @@ Creating a new release will trigger a deployment to the production server.
 
 ## Local Development
 
-Before continuing, make sure that you have [yarn installed](https://yarnpkg.com/lang/en/docs/install/) on your system. If you're on MacOS with [homebrew](https://brew.sh/), it's as simple as running `brew install yarn` from your terminal.
-
-### Run Development Server (Local)
-
-```bash
-# install dependencies
-$ yarn
-
-# serve with hot reload at localhost:3000
-$ yarn run dev
-```
+Please see the [Local Development Guide](https://github.com/GreenhouseStudios/sourcery-web-app/wiki/Local-Development-Guide).
 
 ## Important Packages & Tools Used
 
