@@ -24,4 +24,19 @@ docker-compose -f docker-compose-release.yml up
 
 This will take a while to build, but is reusable once built, and is just easier in my opinion.
 
-*WIP*
+## TODO: ORGANIZE SCRATCH NOTES BELOW
+
+```
+docker-compose -f docker-compose-release.yml exec -u 0 app bash
+apt-get update && apt-get install -y nano
+
+
+nano /archivespace/config/config.rb
+AppConfig[:plugins] = ['local', 'lcnaf', 'sourcery']
+AppConfig[:orgId] = '6MzXvi9PQEQ3FiOVx25d'
+
+docker-compose -f docker-compose-release.yml exec app bash
+git clone https://github.com/GreenhouseStudios/sourcery-for-archivesspace.git
+mv sourcery-for-archivesspace/sourcery/ sourcery
+rm -rf sourcery-for-archivesspace
+```
