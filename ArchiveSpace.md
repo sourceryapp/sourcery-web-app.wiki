@@ -28,7 +28,7 @@ This will take a while to build, but is reusable once built, and is just easier 
 
 If you have used docker to set up ArchiveSpace, these instructions are for you.  Manual installations can use these as a reference but obviously will not have the same paths and commands.
 
-** Installing Nano, to change config file **
+**Installing Nano, to change config file**
 
 While the docker containers are running, in that project directory, run the following commands to log into the application as root and install Nano.
 
@@ -37,7 +37,7 @@ docker-compose -f docker-compose-release.yml exec -u 0 app bash
 apt-get update && apt-get install -y nano
 ```
 
-** Change ArchiveSpace Config to include Sourcery Plugin **
+**Change ArchiveSpace Config to include Sourcery Plugin**
 
 While logged in as root with the above `docker-compose` command, edit the file with nano:
 ```
@@ -52,7 +52,7 @@ AppConfig[:orgId] = '6MzXvi9PQEQ3FiOVx25d'
 
 You are all set with root access now.  Save and exit the file.
 
-** Install Sourcery ArchiveSpace Plugin **
+**Install Sourcery ArchiveSpace Plugin**
 
 You will need access to the private repository for this to work, in some fashion.  Generally, this would be having a 'personal use token' on your account ready.
 
