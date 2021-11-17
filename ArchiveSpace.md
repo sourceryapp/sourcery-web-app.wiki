@@ -6,7 +6,7 @@ This documentation will cover setting up a local ArchiveSpace testing instance, 
 
 ## Sourcery Plugin for ArchiveSpace
 
-You can read more about how to install this plugin on the official Github repository (TODO: Repository Link).
+You can read more about how to install this plugin on the official [GitHub repository](https://github.com/GreenhouseStudios/sourcery-for-archivesspace.git).
 
 ## ArchiveSpace Test Instance
 
