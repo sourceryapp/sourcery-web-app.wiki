@@ -24,46 +24,23 @@ docker-compose -f docker-compose-release.yml up
 
 This will take a while to build, but is reusable once built, and is just easier in my opinion.
 
-### Installing the Sourcery Plugin to ArchiveSpace
+### Local Development: Installing the Sourcery Plugin to ArchiveSpace
 
-If you have used docker to set up ArchiveSpace, these instructions are for you.  Manual installations can use these as a reference but obviously will not have the same paths and commands.
+If you have used docker to set up ArchiveSpace, these instructions are for you.  The principles can be applied to a manual install, though.
 
-**Installing Nano, to change config file**
+The most efficient local development environment required a few things:
 
-While the docker containers are running, in that project directory, run the following commands to log into the application as root and install Nano.
-
-```
-docker-compose -f docker-compose-release.yml exec -u 0 app bash
-apt-get update && apt-get install -y nano
-```
-
-**Change ArchiveSpace Config to include Sourcery Plugin**
-
-While logged in as root with the above `docker-compose` command, edit the file with nano:
-```
-nano /archivesspace/config/config.rb
-```
-
-Find the line AppConfig[:plugins], and change it to the following two lines:
-```
-AppConfig[:plugins] = ['local', 'lcnaf', 'sourcery']
-AppConfig[:orgId] = '6MzXvi9PQEQ3FiOVx25d'
-```
-
-You are all set with root access now.  Save and exit the file.
-
-**Install Sourcery ArchiveSpace Plugin**
-
-You will need access to the private repository for this to work, in some fashion.  Generally, this would be having a 'personal use token' on your account ready.
-
-Log into the application as the archivesspace user, and grab the plugin from GitHub:
+* Replacing the `docker-compose-release.yml` file with a slightly modified version, that mounts a config file and plugin directory for you.  You can find a copy of this file [on this Gist](https://gist.github.com/briankelleher/86780421cb5105a226d53994b36eb49a).
+* Adding a `config/config.rb` file to your project, so it is prepared to run Sourcery as a plugin.  You can find a copy of this file [on this Gist](https://gist.github.com/briankelleher/1dc760336f46e3de23d49fc03258d3e4).
+* Installing the Sourcery for ArchiveSpace plugin to your install, either via Git or export.  In the `sourcery` directory of the installed repository lies the plugin, that should be placed in the `plugins` directory.
 
 ```
-docker-compose -f docker-compose-release.yml exec app bash
-cd /archivessspace/plugins
-git clone https://github.com/GreenhouseStudios/sourcery-for-archivesspace.git
-mv sourcery-for-archivesspace/sourcery/ sourcery
-rm -rf sourcery-for-archivesspace
+config/        <-- New
+|---config.rb  <-- New
+plugins/
+|---sourcery/  <-- New
+docker-compose-release.yml  <-- Modified
 ```
 
-Restart the docker instances, and archivessspace should be using Sourcery plugin now.
+
+The docker-compose instance will need to be paused if you make changes to the plugin, so that when you restart it with `docker-compose -f docker-compose-release.yml up`, the changes will be reflected in the application.
