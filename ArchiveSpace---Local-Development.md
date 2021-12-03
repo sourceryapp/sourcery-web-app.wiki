@@ -50,7 +50,7 @@ http://localhost:3000/ -- Staff
 http://localhost:3001/ -- Public
 ```
 
-If changes are made to the Sourcery plugin, depending on the changes made, you might need to restart one or multiple components running in terminals (public | backend | frontend).
+If changes are made to the Sourcery plugin, depending on the changes made, you might need to restart one or multiple components running in terminals (public | backend | frontend).  Usually when making ERB changes or `config.rb `changes, you will need to restart `public:devserver`.
 
 
 ## Example: Start Release Version with Docker
